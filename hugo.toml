@@ -1,4 +1,4 @@
-baseURL = 'https://github.keitaw.io'
+baseURL = 'https://keitaw.github.io/'
 languageCode = 'en-us'
 title = 'Keita Watanabe'
 theme = 'PaperMod'
@@ -15,10 +15,15 @@ theme = 'PaperMod'
     url = "/"
     weight = 1
 [[menu.main]]
+    identifier = "newsletter"
+    name = "Newsletter"
+    url = "/newsletter/"
+    weight = 2
+[[menu.main]]
     identifier = "about"
     name = "About me"
-    url = "/about"
-    weight = 2
+    url = "/about/"
+    weight = 3
 
 [[params.socialIcons]]
     name = "Github"
@@ -32,4 +37,5 @@ theme = 'PaperMod'
 [markup.goldmark.renderHooks.image]
   enableDefault = true
 [params]
+  description = "Keita Watanabe's blog and newsletter on training and serving large machine learning models."
   mainSections = ["posts", "newsletter"]
