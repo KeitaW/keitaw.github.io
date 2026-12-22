@@ -1,0 +1,5 @@
+{{- if eq .Section "newsletter" }}
+{{- with resources.Get "css/newsletter.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+{{- end -}}
+{{- end -}}

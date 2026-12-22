@@ -26,3 +26,10 @@ theme = 'PaperMod'
 [[params.socialIcons]]
     name = "LinkedIn"
     url = "https://www.linkedin.com/in/keitawatanabe/"
+# Newsletter pages: resolve links between Markdown files, and list issues on the first page.
+[markup.goldmark.renderHooks.link]
+  enableDefault = true
+[markup.goldmark.renderHooks.image]
+  enableDefault = true
+[params]
+  mainSections = ["posts", "newsletter"]

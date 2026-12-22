@@ -1,0 +1,12 @@
+/* Newsletter headlines are full sentences, so h2 and h3 are smaller than the theme's. */
+.post-content h2 { font-size: 24px; line-height: 1.35; }
+.post-content h3 { font-size: 20px; line-height: 1.4; }
+/* Calculations and command output wrap instead of scrolling sideways. */
+.post-content pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
+/* Figures are drawn on white, also in the dark theme. */
+.post-content img { background: #fff; }
+/* On a phone, a figure keeps a readable size and scrolls sideways. */
+@media (max-width: 600px) {
+  .post-content p:has(> img) { overflow-x: auto; }
+  .post-content p > img { width: 700px; max-width: none; }
+}
