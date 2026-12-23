@@ -1,5 +1,5 @@
-baseURL = 'https://github.keitaw.io'
-languageCode = 'en-us'
+baseURL = 'https://keitaw.github.io/'
+locale = 'en-US'
 title = 'Keita Watanabe'
 theme = 'PaperMod'
 [caches]
@@ -15,10 +15,15 @@ theme = 'PaperMod'
     url = "/"
     weight = 1
 [[menu.main]]
+    identifier = "newsletter"
+    name = "Newsletter"
+    url = "/newsletter/"
+    weight = 2
+[[menu.main]]
     identifier = "about"
     name = "About me"
-    url = "/about"
-    weight = 2
+    url = "/about/"
+    weight = 3
 
 [[params.socialIcons]]
     name = "Github"
@@ -28,8 +33,9 @@ theme = 'PaperMod'
     url = "https://www.linkedin.com/in/keitawatanabe/"
 # Newsletter pages: resolve links between Markdown files, and list issues on the first page.
 [markup.goldmark.renderHooks.link]
-  enableDefault = true
+  useEmbedded = "fallback"
 [markup.goldmark.renderHooks.image]
-  enableDefault = true
+  useEmbedded = "fallback"
 [params]
+  description = "Keita Watanabe's blog and newsletter on training and serving large machine learning models."
   mainSections = ["posts", "newsletter"]
