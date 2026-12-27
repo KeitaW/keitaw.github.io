@@ -1,0 +1,10 @@
+/* Figures are drawn on white, also in the dark theme. */
+.post-content img { background: #fff; }
+[data-theme=dark] .post-content img { padding: 12px; }
+/* Block math gets the same space around it as a paragraph. */
+.post-content math[display=block] { margin: 0 0 var(--content-gap); }
+/* On a phone, more of a table fits before it scrolls. */
+@media (max-width: 600px) {
+  .post-content table { font-size: 14px; }
+  .post-content td { white-space: nowrap; }
+}

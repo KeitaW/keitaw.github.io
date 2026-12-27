@@ -1,0 +1,4 @@
+{{- $year := "" -}}
+{{- range sort hugo.Data.elsewhere "date" "desc" }}{{ $y := (time.AsTime .date).Format "2006" }}{{ if ne $y $year }}{{ if $year }}</ul>{{ end }}
+<h2>{{ $y }}</h2><ul>{{ $year = $y }}{{ end }}
+<li><a href="{{ .url }}">{{ .title }}</a> ({{ .where }})</li>{{ end }}</ul>
